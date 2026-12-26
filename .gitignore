@@ -1,0 +1,20 @@
+# Secrets and local Azure state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.azure/
+outputs/
+*.log
+azure.json
+*.publishsettings
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
